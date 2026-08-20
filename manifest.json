@@ -1,0 +1,17 @@
+{
+  "name": "BLOOM BOUTIQUE",
+  "short_name": "BLOOM",
+  "description": "Mode, beauté, parfums, sacs, bijoux, chaussures, accessoires & tech — commande directe sur WhatsApp.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFF8FB",
+  "theme_color": "#FF5FA2",
+  "lang": "fr",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

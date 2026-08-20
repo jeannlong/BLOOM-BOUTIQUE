@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BLOOM BOUTIQUE — Mode, Beauté & Lifestyle</title>
+<meta name="description" content="BLOOM BOUTIQUE — robes, beauté, parfums, sacs, bijoux, chaussures, accessoires et tech. Commandez directement sur WhatsApp." />
+
+<!-- ===== PWA ===== -->
+<link rel="manifest" href="manifest.json" />
+<meta name="theme-color" content="#FF5FA2" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="BLOOM" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <a href="#accueil" class="logo">
+    <span class="logo-bloom">BLOOM</span><span class="logo-boutique"> BOUTIQUE</span>
+  </a>
+
+  <div class="liens" id="menuLiens">
+    <a href="#accueil">Accueil</a>
+    <a href="#boutique">Boutique</a>
+    <a href="#avis">Avis</a>
+    <a href="#contact">Contact</a>
+    <button class="btn-whatsapp mobile" onclick="ouvrirWhatsapp('Bonjour BLOOM BOUTIQUE, j\'ai une question 👋')">💬 WhatsApp</button>
+  </div>
+
+  <button class="btn-whatsapp desktop" onclick="ouvrirWhatsapp('Bonjour BLOOM BOUTIQUE, j\'ai une question 👋')">
+    <span class="ring"></span>
+    💬 WhatsApp
+  </button>
+
+  <button class="burger" id="burgerBtn" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ===== BANDEAU DÉFILANT ===== -->
+<div class="bandeau">
+  <div class="bandeau-track">
+    <span>✨ Livraison rapide à Douala 24-48h</span>
+    <span>💬 Commande directe sur WhatsApp</span>
+    <span>⭐ Plus de 500 clientes satisfaites</span>
+    <span>🎁 Nouveaux articles chaque semaine</span>
+    <span>✨ Livraison rapide à Douala 24-48h</span>
+    <span>💬 Commande directe sur WhatsApp</span>
+    <span>⭐ Plus de 500 clientes satisfaites</span>
+    <span>🎁 Nouveaux articles chaque semaine</span>
+  </div>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="accueil" class="hero">
+  <div class="aurora" id="aurora" aria-hidden="true"></div>
+  <div class="particules" id="particules" aria-hidden="true"></div>
+
+  <div class="contenu reveal">
+    <span class="eyebrow">✨ mode · beauté · lifestyle</span>
+    <h1>
+      Brille comme<br />
+      <span class="gradient">toi-même.</span>
+    </h1>
+    <p class="mots-rotatifs">Découvre nos <span id="motRotatif">Robes</span></p>
+    <p class="sous-titre">
+      Robes, beauté, parfums, sacs, bijoux, chaussures, accessoires homme
+      et tech — toute la sélection BLOOM BOUTIQUE, commandée directement
+      sur WhatsApp, sans détour.
+    </p>
+    <div class="actions">
+      <button class="cta-principal" onclick="document.getElementById('boutique').scrollIntoView({behavior:'smooth'})">
+        Découvrir la boutique
+      </button>
+      <a href="#contact" class="cta-secondaire">Nous contacter</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-chiffre" data-cible="500">0</span><span class="stat-suffixe">+</span>
+        <span class="stat-label">Clientes satisfaites</span>
+      </div>
+      <div class="stat">
+        <span class="stat-chiffre" data-cible="1200">0</span><span class="stat-suffixe">+</span>
+        <span class="stat-label">Commandes livrées</span>
+      </div>
+      <div class="stat">
+        <span class="stat-chiffre" data-cible="4" data-decimal="9">0</span>
+        <span class="stat-label">★ Satisfaction</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="constellation" aria-hidden="true">
+    <div class="carte c1"></div>
+    <div class="carte c2"></div>
+    <div class="carte c3"></div>
+  </div>
+</section>
+
+<!-- ===== COMMENT COMMANDER ===== -->
+<section class="comment-commander reveal">
+  <div class="entete">
+    <span class="eyebrow">/// simple et rapide</span>
+    <h2>Comment commander ?</h2>
+  </div>
+  <div class="etapes">
+    <div class="etape">
+      <span class="etape-num">1</span>
+      <span class="etape-icone">🛍️</span>
+      <h3>Choisis ton article</h3>
+      <p>Parcours la boutique et clique sur le produit qui te plaît.</p>
+    </div>
+    <div class="etape">
+      <span class="etape-num">2</span>
+      <span class="etape-icone">💬</span>
+      <h3>Envoie sur WhatsApp</h3>
+      <p>Un message pré-rempli s'ouvre automatiquement, en un clic.</p>
+    </div>
+    <div class="etape">
+      <span class="etape-num">3</span>
+      <span class="etape-icone">📦</span>
+      <h3>Reçois ta commande</h3>
+      <p>On confirme la disponibilité et on organise la livraison.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOUTIQUE ===== -->
+<section id="boutique" class="boutique">
+  <div class="entete reveal">
+    <span class="eyebrow">/// la sélection</span>
+    <h2>Boutique</h2>
+    <div class="note-globale" id="noteGlobale"></div>
+  </div>
+
+  <div class="recherche-wrap reveal">
+    <input type="text" id="recherche" class="champ-recherche" placeholder="🔍 Rechercher un produit (ex: robe, sac, parfum...)" />
+  </div>
+
+  <div class="filtres reveal" id="filtres"></div>
+  <div class="grille" id="grilleProduits"></div>
+  <p class="aucun-resultat" id="aucunResultat" hidden>Aucun produit ne correspond à ta recherche 🙁</p>
+</section>
+
+<!-- ===== FORMULAIRE DE COMMANDE ===== -->
+<section class="commande">
+  <div class="carte-form reveal">
+    <span class="eyebrow">/// commande rapide</span>
+    <h2>Une envie précise ?</h2>
+    <p class="intro">
+      Remplis ce formulaire, il s'ouvre directement sur WhatsApp avec
+      ta demande déjà rédigée — plus rapide pour te répondre.
+    </p>
+
+    <form id="formCommande">
+      <div class="champ">
+        <label for="nom">Nom complet</label>
+        <input id="nom" type="text" required placeholder="Ton nom" />
+      </div>
+      <div class="champ">
+        <label for="telephone">Téléphone</label>
+        <input id="telephone" type="tel" required placeholder="+237 6XX XXX XXX" />
+      </div>
+      <div class="champ">
+        <label for="produit">Produit souhaité</label>
+        <input id="produit" type="text" required placeholder="Ex : Robe Satin Nova" />
+      </div>
+      <div class="champ">
+        <label for="ville">Ville</label>
+        <input id="ville" type="text" placeholder="Ex : Douala" />
+      </div>
+      <div class="champ">
+        <label for="messageForm">Message (optionnel)</label>
+        <textarea id="messageForm" rows="3" placeholder="Précisions, taille, couleur..."></textarea>
+      </div>
+
+      <button type="submit" class="btn-envoyer" id="btnEnvoyer">Envoyer sur WhatsApp 💬</button>
+      <p class="confirmation" id="confirmationCommande" hidden>✅ Ta demande a été ouverte dans WhatsApp !</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== AVIS ===== -->
+<section id="avis" class="avis-section">
+  <div class="entete reveal">
+    <span class="eyebrow">/// elles ont commandé</span>
+    <h2>Avis clientes</h2>
+  </div>
+
+  <div class="contenu">
+    <div class="liste-avis reveal" id="listeAvis"></div>
+
+    <div class="carte-form-avis reveal">
+      <h3>Laisser un avis</h3>
+      <form id="formAvis">
+        <input type="text" id="nomAvis" placeholder="Ton nom" required />
+        <div class="choix-etoiles" id="choixEtoiles"></div>
+        <textarea id="commentaireAvis" rows="3" placeholder="Ton expérience..." required></textarea>
+        <button type="submit">Publier mon avis</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="contact" class="footer">
+  <div class="haut">
+    <div class="bloc-marque">
+      <span class="logo"><span class="logo-bloom">BLOOM</span><span class="logo-boutique"> BOUTIQUE</span></span>
+      <p>Mode, beauté, parfums, sacs, bijoux, chaussures, accessoires &amp; tech — commande simple, réponse rapide.</p>
+    </div>
+    <div class="bloc-contact">
+      <h4>Contact</h4>
+      <a href="https://wa.me/237671772976" target="_blank" class="lien-contact">💬 WhatsApp : +237 671 772 976</a>
+      <a href="tel:+237671772976" class="lien-contact">📞 Appeler : +237 671 772 976</a>
+    </div>
+    <div class="bloc-liens">
+      <h4>Navigation</h4>
+      <a href="#accueil">Accueil</a>
+      <a href="#boutique">Boutique</a>
+      <a href="#avis">Avis</a>
+    </div>
+  </div>
+  <div class="bas">
+    <p>© <span id="anneeActuelle"></span> BLOOM BOUTIQUE. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<!-- ===== BOUTON WHATSAPP FLOTTANT ===== -->
+<button class="fab-whatsapp" onclick="ouvrirWhatsapp('Bonjour BLOOM BOUTIQUE 👋, je viens de votre site !')" aria-label="Contacter sur WhatsApp">
+  <span class="ring"></span>
+  <span class="icone">💬</span>
+</button>
+
+<!-- ===== MODAL DÉTAIL PRODUIT ===== -->
+<div class="overlay-modal" id="overlayModal">
+  <div class="modal-produit" id="modalProduit">
+    <button class="fermer-modal" id="fermerModal" aria-label="Fermer">✕</button>
+    <div class="modal-contenu"></div>
+  </div>
+</div>
+
+<!-- ===== TOAST (confirmation lien copié) ===== -->
+<div class="toast" id="toast"></div>
+
+<!-- ===== BANNIÈRE INSTALLATION PWA ===== -->
+<div class="banniere-install" id="banniereInstall" hidden>
+  <span>📲 Installe BLOOM BOUTIQUE comme une application !</span>
+  <div class="banniere-actions">
+    <button id="btnInstaller">Installer</button>
+    <button id="btnFermerBanniere" class="fermer">✕</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
